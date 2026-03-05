@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.cache
+.mypy_cache/
+.pyre_configuration
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+.agent/
+
+# Reinforcement Learning & ML
+logs/
+runs/
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.onnx
+checkpoints/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+.python-version
